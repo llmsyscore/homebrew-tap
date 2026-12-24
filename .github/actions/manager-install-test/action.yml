@@ -100,7 +100,7 @@ runs:
         c="$(code -b "$jar" "$mgr/api/me")"
         [ "$c" = "403" ] || { echo "temporary password was not held at the change step (/api/me returned $c)"; exit 1; }
         body="$(jq -n --arg c "$temp" --arg n "ci-admin-rotated-pw" '{current_password: $c, new_password: $n}')"
-        c="$(code -b "$jar" -X POST -H 'Content-Type: application/json' -d "$body" "$mgr/api/account/password")"
+        c="$(code -b "$jar" -c "$jar" -X POST -H 'Content-Type: application/json' -d "$body" "$mgr/api/account/password")"
         [ "$c" = "200" ] || { echo "password change returned $c"; exit 1; }
         c="$(code -b "$jar" "$mgr/api/me")"
         [ "$c" = "200" ] || { echo "/api/me after the password change returned $c"; exit 1; }
