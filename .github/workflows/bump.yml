@@ -39,7 +39,7 @@ jobs:
           latest="$(gh api repos/llmsyscore/llm-systems-manager/releases/latest -q .tag_name)"
           current="$(sed -n 's|.*releases/download/\(v[0-9][^/]*\)/.*|\1|p' Formula/llm-systems-agent.rb | head -n1)"
           [ -n "$latest" ] && [ -n "$current" ]
-          echo "$latest" | grep -Eq '^v[0-9][0-9A-Za-z.-]*$'
+          grep -Eq '^v[0-9][0-9A-Za-z.-]*$' <<< "$latest"
           {
             echo "latest=$latest"
             echo "current=$current"
