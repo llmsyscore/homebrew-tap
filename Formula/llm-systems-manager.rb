@@ -1,8 +1,8 @@
 class LlmSystemsManager < Formula
   desc "Real-time monitoring + control panel for a small LLM lab (manager)"
   homepage "https://github.com/llmsyscore/llm-systems-manager"
-  url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.5.1/llm-systems-manager-v3.5.1-brew.tar.gz"
-  sha256 "954e6be2ea415f0e279a61c3b3dbc628f4408a767d24a1f182a7f53e4d0e29bf"
+  url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.6.0/llm-systems-manager-v3.6.0-brew.tar.gz"
+  sha256 "fcccd8844d0267c50dd9e60235c1e2bd6f6f392e9a0845fe22ffef5746be2b67"
   license "AGPL-3.0-only"
 
   livecheck do
