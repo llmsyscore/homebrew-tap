@@ -11,23 +11,23 @@ class LlmSystemsAgent < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.5.1/llm-systems-agent-macos-arm64-brew.tar.gz"
-      sha256 "d30d05f462ba38ec7b7f1f864cd942201b37f07acd0b3f4dc3aab07c440ba20c"
+      url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.6.0/llm-systems-agent-macos-arm64-brew.tar.gz"
+      sha256 "01b12f4b410e1607deb743e19aa152f486504a894686326c576686c6d3cbdcc3"
     end
     on_intel do
-      url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.5.1/llm-systems-agent-macos-arm64-brew.tar.gz"
-      sha256 "d30d05f462ba38ec7b7f1f864cd942201b37f07acd0b3f4dc3aab07c440ba20c"
+      url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.6.0/llm-systems-agent-macos-arm64-brew.tar.gz"
+      sha256 "01b12f4b410e1607deb743e19aa152f486504a894686326c576686c6d3cbdcc3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.5.1/llm-systems-agent-linux-x86_64-brew.tar.gz"
-      sha256 "8cae14f15dff6e440cde69bed516d10f9fec10399a68eab40537d1f293aecd6d"
+      url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.6.0/llm-systems-agent-linux-x86_64-brew.tar.gz"
+      sha256 "a4c3b5262e882d9fdf1504e3b5e88cc4edc848920f54d869e6edcaaf923f125f"
     end
     on_arm do
-      url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.5.1/llm-systems-agent-linux-arm64-brew.tar.gz"
-      sha256 "bc2797ba76e4cd22167c994d17116bc7a4f1ddf95b4ef1c87bf445b93bb6ceef"
+      url "https://github.com/llmsyscore/llm-systems-manager/releases/download/v3.6.0/llm-systems-agent-linux-arm64-brew.tar.gz"
+      sha256 "f62ecced0c13fb874edcfbe53f5803263383f36a71c7afa16772040181ca0cce"
     end
   end
 
